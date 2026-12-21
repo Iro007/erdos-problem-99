@@ -76,3 +76,29 @@ Next test whether global diameter minimality prohibits opening all short diagona
 
 ### Review outcome
 Gemini Neon XHigh and Gemini Helium XHigh via Antigravity independently accepted the mathematical argument with minor revisions. Applied the sharper coefficient 2R by expanding π(√(nh/π)+R)², stated the n threshold, clarified scaling, monotonicity, face walks and bipartiteness. Reran the numerical checks. No outstanding mathematical objection to the partial estimate. Priority remains unverified. Exact #99 remains open.
+Submission tb88hd received on 2026-12-20 as partial, commit ee4b33b. Verdict pending. https://erdosproblemaday.com/submission/tb88hd
+
+## Lean 4 follow-up — 2026-12-20
+The official target is preserved as a proposition, not proved. See formal/README.md.
+Lean 4.34.1, mathlib d13f23b723b8a846827a245b89c10fc7d3f11612.
+Both lake env lean Erdos99.lean and lake build (2423 jobs) succeeded.
+Axiom output for reduction, count_step, nonunit and surplus contains only
+propext, Classical.choice and Quot.sound. This does not certify the cap or
+Euler bounds. Independent clean installation not tested.
+
+Gemini Neon XHigh examined geometry and a finite-gap reduction. Helium XHigh
+reviewed quantifiers and counterexamples. Devin refused the untrusted directory.
+For any fixed finite A the positive excesses over 1 have a gap from zero.
+The prior bound permits changing A as the tolerance decreases. To see why this
+matters stretch the triangular lattice vertically by 1+1/n. Squared lengths
+are a²+ab+b²+3b²(2/n+1/n²)/4, so only horizontal consecutive edges have length
+one, yet the elementary triangle has all sides at most 1+1/n. No optimality
+claim. scripts/stretch99.py verifies n=3 through 200 by integer arithmetic.
+
+Another necessary condition for a triangle-free minimizer follows from surplus.
+Write m for pairs within 1+e and u for unit pairs. Then m-u ≥ n+4−B/(2c).
+The next step is to use diameter optimality to control these strictly nonunit
+pairs. Specifically test whether their short diagonals in unit rhombi can be
+opened by an infinitesimal motion preserving the contact constraints while
+decreasing all diameter pairs. A jammed boundary can defeat this route.
+No new submission or claim of a complete solution.
