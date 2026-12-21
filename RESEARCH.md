@@ -68,3 +68,11 @@ Results below were gathered across exploratory multi-start SLSQP runs (`scripts/
 ## Status
 - **Completed:** Verified partial Theorems 1–4 (`PROOF.md`), 50-digit Decimal audit (`scripts/audit_json.py`), adversarial referee audit passed after resolving all 3 FATAL, 8 MODERATE, and 13 MINOR objections, and animations (`animation/erdos99_resolution.gif`, `animation/erdos99_animation.html`).
 - **Full conjecture #99:** Remains **OPEN** (no proof or disproof claimed).
+
+## 2026-12-20 — Quantitative relaxation, unreviewed
+Rechecked https://erdosproblemaday.com/problem/99 and https://github.com/teorth/erdosproblems/blob/main/data/problems.yaml (local snapshot problems.yaml, lines 1809–1823). Both list open and $100. https://mathmining.xyz/ tracks submissions. Search located https://zenodo.org/records/22768362 on rigidity and rhombic reductions. Full text and novelty comparison pending.
+See near99.md for the cap argument and its exactness obstruction. Run python scripts/near99.py. Small archived samples and regular hexagons give vacuous bounds. Circular lattice patches of radii 100, 1000 and 10000 give positive bounds below exact counts. These are not certified minimizers.
+Next test whether global diameter minimality prohibits opening all short diagonals in a connected rhombic region with boundary constrained by diameter pairs. A density bound with arbitrarily small positive slack alone fails by the sheared lattice construction. Independent adversarial review pending model access. No submission.
+
+### Review outcome
+Gemini Neon XHigh and Gemini Helium XHigh via Antigravity independently accepted the mathematical argument with minor revisions. Applied the sharper coefficient 2R by expanding π(√(nh/π)+R)², stated the n threshold, clarified scaling, monotonicity, face walks and bipartiteness. Reran the numerical checks. No outstanding mathematical objection to the partial estimate. Priority remains unverified. Exact #99 remains open.
