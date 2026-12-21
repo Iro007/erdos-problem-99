@@ -102,3 +102,28 @@ pairs. Specifically test whether their short diagonals in unit rhombi can be
 opened by an infinitesimal motion preserving the contact constraints while
 decreasing all diameter pairs. A jammed boundary can defeat this route.
 No new submission or claim of a complete solution.
+
+## First-order rigidity and global comparison, 2026-12-20
+
+Devin SWE-2.1 Max drafted the pairwise displacement and common-step code.
+SWE-2.1 XHigh drafted the normalization, continuity and final contradiction.
+Gemini Helium XHigh reviewed first, then Neon XHigh, then Codex checked
+assumptions, integrated the drafts, fixed the Lean API and ran the kernel.
+Resolved the common-time issue by intersecting finitely many eventual
+predicates. Normalizing by the minimum image distance handles lost contacts.
+The final build passed all 2427 jobs. Erdos99.no_motion reports propext,
+Classical.choice and Quot.sound only. No clean-machine rebuild was attempted.
+
+The exact conjecture is still open here. A proof by merely finding strict
+first-order descent on every triangle-free near-optimal packing fails:
+formal/Barrier.md constructs regular odd rings with dense isolated interiors,
+diameter 2 sqrt(n h / π) + 2(1-h) + o(1), h = √3/2, that pass the no-motion
+test but lose to a global competitor. This is a mathematical argument outside
+Lean. scripts/ring99.py tested six ring sizes from 51 to 10001. The global
+competitor is essential. The construction does not refute the conjecture.
+
+Next target: bound how many points a triangle-free stressed boundary can
+enclose at unit separation, including boundary-adjacent contacts. Aim for
+a strict count below π D²/(4h), where translation averaging gives a better
+competitor. The annular clearance used for the examples need not hold for
+general boundaries. No new external submission or priority claim.

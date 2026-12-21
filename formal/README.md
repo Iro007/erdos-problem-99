@@ -21,3 +21,18 @@ This is stronger than allowing the threshold on n to depend on the tolerance.
 The algebraic counting lemmas accept the cap and Euler inequalities as
 hypotheses. No area calculation, geometric planarity argument or global
 optimality claim is certified by these algebraic lemmas.
+
+## First-order obstruction
+
+`Motion.lean` proves the pairwise displacement estimates and rescaling
+argument for global optimality. `Bridge.lean` combines them by finite
+intersection on a right neighborhood of zero. The result
+`Erdos99.no_motion` excludes a field of velocities with nonnegative
+contact derivatives and strictly negative derivatives on every diameter
+pair in a global minimizer. This does not exclude flexes with a zero
+diameter derivative or establish that a unit triangle exists.
+
+`Barrier.md` gives an informal infinite family explaining why this
+necessary condition alone cannot resolve #99. Run
+`python ../scripts/ring99.py` for numerical checks of the identity and
+asymptotic gap. The example is not formalized.
