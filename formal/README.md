@@ -36,3 +36,21 @@ diameter derivative or establish that a unit triangle exists.
 necessary condition alone cannot resolve #99. Run
 `python ../scripts/ring99.py` for numerical checks of the identity and
 asymptotic gap. The example is not formalized.
+
+## Finite capacity
+
+Threshold.lean is the unchanged Lean source from Vasily Psykovsky,
+*Concentration and Critical Capacity in Planar Minimum-Diameter Packings*,
+version 1.0, [Zenodo supplement](https://doi.org/10.5281/zenodo.25114621),
+lean/Threshold.lean, copyright 2026 Vasily Psykovsky, Apache License 2.0
+(see Apache-2.0.txt). Its upstream SHA-256 is
+cf3c6cdd7a792366030e89c39227dfb8a5e1bcfeb71bdb9f581e4b0bd5a9e0d8.
+This project checks it on 4.34.1 instead of the author's 4.33.1.
+Lake builds missing dependencies automatically.
+
+Capacity99.lean imports Bridge and Threshold. The combined statement
+uses actual pair counts, but the cap-area inequality and the unit edge
+bound are inputs. The scalar B and c are not constructed in Lean.
+Use e>0 as in near99.md and n≥3 for the triangle-free Euler estimate.
+No theorem here proves the structural reduction to a polygon. Wall.md
+distinguishes the extra geometric hypotheses and informal argument.

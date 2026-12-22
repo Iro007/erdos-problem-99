@@ -1,5 +1,5 @@
 name = "erdos99"
-defaultTargets = ["Erdos99", "Motion", "Bridge"]
+defaultTargets = ["Erdos99", "Motion", "Bridge", "Capacity99"]
 [[lean_lib]]
 name = "Erdos99"
 [[require]]
@@ -12,3 +12,8 @@ name = "Motion"
 
 [[lean_lib]]
 name = "Bridge"
+
+[[lean_lib]]
+name = "Threshold"
+[[lean_lib]]
+name = "Capacity99"

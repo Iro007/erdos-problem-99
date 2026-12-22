@@ -127,3 +127,29 @@ enclose at unit separation, including boundary-adjacent contacts. Aim for
 a strict count below π D²/(4h), where translation averaging gives a better
 competitor. The annular clearance used for the examples need not hold for
 general boundaries. No new external submission or priority claim.
+
+## External verdicts checked 2026-12-21
+- https://erdosproblemaday.com/submission/dfwpyk — PARTIAL for PROOF.md. The referee checked the lower diameter bound, contact graph estimates and selected numerical data. No review of the upper bound or Theorem 3 proof. The 19-point curved hexagonal arrangement is classical.
+- https://erdosproblemaday.com/submission/tb88hd — VERIFIED for the distinct positive-tolerance estimate in near99.md at ee4b33b. The referee checked the geometric argument and ran near99.py. Priority remains unknown. Neither verdict certifies the full conjecture or the later Lean files.
+- https://doi.org/10.5281/zenodo.25114621 — abstract checked only. Next compare the explicit hypotheses of the conditional Lean capacity theorem with our no_motion conclusion before trying to apply it. Do not assume the proposed geometric reduction is formalized.
+
+## 2026-12-21 — Capacity integration
+Read the relevant manuscript sections and extracted the original Threshold
+module from https://doi.org/10.5281/zenodo.25114621 (Psykovsky, v1.0).
+Verified Zenodo MD5s and compiled that module with project Mathlib.
+The structural reduction and disk comparison were not kernel checked.
+SWE-2.1 Max and XHigh drafted cover, exchange and combination. Helium and
+then Neon reviewed. Codex integrated, bound the pair counts to the sets,
+and wrote deleted_cover and blocker after XHigh returned no response for
+that step. Helium and Neon reviewed the integration. Lake build succeeded
+(2432 jobs). The four printed results in Capacity99 use only propext,
+Classical.choice and Quot.sound. The reviewer concerns about typeclass
+resolution and inequality direction were settled by compilation. The
+geometric assumptions remain explicit, including Peels on retained sites.
+See formal/Wall.md and scripts/wall99.py. The paired-site example defeats
+the bisector-only argument. The finite exchange condition implies any
+strict insertion set U requires more deletions than insertions if all
+remaining contacts peel. Next try simultaneous two-edge replacements
+that also move the nearby interior blockers, or find a uniform upper
+bound for the maximal strict refill. No full proof, priority claim or
+new submission. Prior animation deletions remain outside this change.
